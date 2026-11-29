@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Ungureanu Mihai-Leon — Open-Source Contributor in Emulation, Systems Engineering, and GPU Architecture">
+  <defs>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#21262d" stroke-width="0.75"/>
+    </pattern>
+    <linearGradient id="fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#0d1117" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="208" rx="9.5" fill="url(#grid-dark)"/>
+  <rect x="1" y="1" width="1198" height="208" rx="9.5" fill="url(#fade-dark)"/>
+
+  <!-- Subtle top accent bar -->
+  <rect x="44" y="34" width="44" height="3" rx="1.5" fill="url(#accent-line-dark)"/>
+
+  <!-- Name and role -->
+  <text x="44" y="84" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.6">Ungureanu Mihai-Leon</text>
+  <text x="44" y="116" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">Open-Source Contributor · Emulation, Systems Engineering &amp; GPU Architecture</text>
+
+  <!-- Technical metadata line -->
+  <circle cx="50" cy="158" r="3.5" fill="#3fb950"/>
+  <text x="64" y="162.5" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">Romania</text>
+  <text x="132" y="162.5" fill="#484f58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">/</text>
+  <text x="148" y="162.5" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">Rust · C++ · D3D12 / DXR · Vulkan · Shader IR · Windows Internals</text>
+
+  <!-- Minimalist pipeline schematic on the right -->
+  <g transform="translate(808, 42)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">
+    <rect x="0" y="0" width="348" height="126" rx="8" fill="#161b22" fill-opacity="0.88" stroke="#30363d" stroke-width="1"/>
+    <text x="16" y="24" fill="#8b949e" font-size="10.5" letter-spacing="0.8">FOCUS PIPELINE</text>
+
+    <!-- Nodes -->
+    <rect x="16" y="40" width="92" height="30" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="62" y="59" text-anchor="middle" fill="#c9d1d9" font-size="11">GUEST IR</text>
+
+    <path d="M 108 55 L 128 55" stroke="#58a6ff" stroke-width="1.25"/>
+    <polygon points="128,55 123,52 123,58" fill="#58a6ff"/>
+
+    <rect x="128" y="40" width="92" height="30" rx="5" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="174" y="59" text-anchor="middle" fill="#58a6ff" font-size="11">SSA / PHI</text>
+
+    <path d="M 220 55 L 240 55" stroke="#58a6ff" stroke-width="1.25"/>
+    <polygon points="240,55 235,52 235,58" fill="#58a6ff"/>
+
+    <rect x="240" y="40" width="92" height="30" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <text x="286" y="59" text-anchor="middle" fill="#c9d1d9" font-size="11">DXR / VK</text>
+
+    <!-- Bottom status strip -->
+    <line x1="16" y1="88" x2="332" y2="88" stroke="#21262d" stroke-width="1"/>
+    <text x="16" y="109" fill="#8b949e" font-size="11">XTP (7 PRs)</text>
+    <text x="116" y="109" fill="#484f58" font-size="11">·</text>
+    <text x="132" y="109" fill="#8b949e" font-size="11">AnyPS5 (3 PRs)</text>
+    <text x="252" y="109" fill="#484f58" font-size="11">·</text>
+    <text x="268" y="109" fill="#3fb950" font-size="11">4 RFCs</text>
+  </g>
+</svg>
